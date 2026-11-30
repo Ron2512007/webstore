@@ -1,0 +1,13 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-LoansApplication<equipment-loans>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.college.loans.LoansApplication",
+            "projectName": "equipment-loans",
+            "args": ""
+        }
+    ]
+}
